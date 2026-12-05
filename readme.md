@@ -12,6 +12,22 @@
 | 4    | Sanghavi     | AU25UG071     | Member |
 | 5    | Toshimah    | AU25UG      | Member |
 
+## Who did what
+
+The ten cleaning steps are split between four members. Each member's steps are in their own file in `scripts/`.
+
+| Member | Cleaning steps | File |
+|--------|----------------|------|
+| Nanda Kishore Raju | 1 Remove duplicates, 2 Standardize text, 3 Normalize cities | `scripts/nanda_kishore_clean.py` |
+| Chaithanya | 4 Parse dates, 5 Convert numbers | `scripts/chaitanya_clean.py` (on branch `chaithanya`, pending merge) |
+| Bhuvan | 6 Fix discounts, 7 Fill missing values | `scripts/bhuvan_clean.py` |
+| Sanghavi | 8 Handle outliers, 9 Validate ratings, 10 Add features, final checks | `scripts/sanghavi_clean.py` |
+
+Notes:
+
+- The four part files use the Retail dataset's column names (for example `Order_Date` and `Quantity`). The complete cleaner for this repo's POS data is `scripts/clean.py`.
+- `scripts/analysis.py` is an optional extra. The required file is `scripts/clean.py`.
+
 ## Architecture
 
 The project uses `pandas` and `numpy` to process POS receipt records. Run `scripts/clean.py` first to create `data/cleaned_pos_data.csv`. Then run `scripts/analysis.py` to print the KPI tables and create `data/pos_kpi_summary.csv`.

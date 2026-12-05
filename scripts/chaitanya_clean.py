@@ -6,7 +6,7 @@
 Input : the table from Part 1 (1,200 rows).
 Output: 1,153 rows with real dates and numeric Quantity, Unit_Price and Delivery_Days. Part 3 (Bhuvan) continues from here.
 Why one date format at a time: pandas' single dayfirst=True call turns 2025-03-04 into 3 April.
-All four parts together are scripts/clean.py.
+Written for the Retail dataset's column names; the complete cleaner for this repo's POS data is scripts/clean.py.
 """
 import pandas as pd
 

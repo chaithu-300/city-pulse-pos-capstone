@@ -7,7 +7,7 @@ Final checks: check_clean() stops the run if any rule is broken (zero nulls, val
 
 Input : the table from Part 3 (1,153 rows).
 Output: the final 1,116-row table, ready to save as data/cleaned_data.csv.
-All four parts together are scripts/clean.py.
+Written for the Retail dataset's column names; the complete cleaner for this repo's POS data is scripts/clean.py.
 """
 import pandas as pd
 

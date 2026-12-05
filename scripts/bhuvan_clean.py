@@ -5,7 +5,7 @@
 
 Input : the table from Part 2 (1,153 rows).
 Output: the same 1,153 rows, with no gaps left in zone, customer, segment, price or discount. Part 4 (Sanghavi) continues from here.
-All four parts together are scripts/clean.py.
+Written for the Retail dataset's column names; the complete cleaner for this repo's POS data is scripts/clean.py.
 """
 import pandas as pd
 

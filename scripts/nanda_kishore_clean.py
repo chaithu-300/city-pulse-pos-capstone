@@ -6,7 +6,7 @@
 
 Input : the raw table, every column read as text:  pd.read_csv("data/raw_data.csv", dtype=str)
 Output: 1,200 rows with clean text and 5 city names. Part 2 (Chaitanya) continues from here.
-All four parts together are scripts/clean.py.
+Written for the Retail dataset's column names; the complete cleaner for this repo's POS data is scripts/clean.py.
 """
 import pandas as pd
 

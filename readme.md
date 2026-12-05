@@ -19,7 +19,7 @@ The ten cleaning steps are split between four members. Each member's steps are i
 | Member | Cleaning steps | File |
 |--------|----------------|------|
 | Nanda Kishore Raju | 1 Remove duplicates, 2 Standardize text, 3 Normalize cities | `scripts/nanda_kishore_clean.py` |
-| Chaithanya | 4 Parse dates, 5 Convert numbers | `scripts/chaitanya_clean.py` (on branch `chaithanya`, pending merge) |
+| Chaithanya | 4 Parse dates, 5 Convert numbers | `scripts/chaitanya_clean.py` |
 | Bhuvan | 6 Fix discounts, 7 Fill missing values | `scripts/bhuvan_clean.py` |
 | Sanghavi | 8 Handle outliers, 9 Validate ratings, 10 Add features, final checks | `scripts/sanghavi_clean.py` |
 

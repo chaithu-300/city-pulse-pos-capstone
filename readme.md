@@ -8,9 +8,9 @@
 |------|------------|----------------|-------|
 | 1    | chaithanya | AU25UG008      | Owner |
 | 2    | Nanda Kishore raju   | AU25UG028     | Member |
-| 3    | Bhuvan   | AU25UG__      | Member |
-| 4    | Sanghavi     | AU25UG__     | Member |
-| 5    | Toshimah    | AU25UG___      | Member |
+| 3    | Bhuvan   | AU25UG018      | Member |
+| 4    | Sanghavi     | AU25UG071     | Member |
+| 5    | Toshimah    | AU25UG      | Member |
 
 ## Architecture
 

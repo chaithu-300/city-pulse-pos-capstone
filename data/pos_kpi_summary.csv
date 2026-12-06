@@ -1,244 +1,185 @@
-Analysis,Group,Subgroup,Metric,Value
-Executive POS Topline KPIs,All,,Total Settled Receipts,914.0
-Executive POS Topline KPIs,All,,Total Units Sold,2411.0
-Executive POS Topline KPIs,All,,Gross Sales,318615.25
-Executive POS Topline KPIs,All,,Total Promo Discount,23313.603000000003
-Executive POS Topline KPIs,All,,Net Sales,295301.647
-Executive POS Topline KPIs,All,,Average Basket Value (ABV),323.08714113785555
-City & Region Sales Leaderboard,South / Bengaluru,Bengaluru,Net Sales,80001.497
-City & Region Sales Leaderboard,South / Bengaluru,Bengaluru,Receipt Count,225.0
-City & Region Sales Leaderboard,South / Bengaluru,Bengaluru,ABV,355.5622088888889
-City & Region Sales Leaderboard,South / Bengaluru,Bengaluru,Sales Share (%),27.091449645724463
-City & Region Sales Leaderboard,West / Mumbai,Mumbai,Net Sales,76813.803
-City & Region Sales Leaderboard,West / Mumbai,Mumbai,Receipt Count,258.0
-City & Region Sales Leaderboard,West / Mumbai,Mumbai,ABV,297.72791860465117
-City & Region Sales Leaderboard,West / Mumbai,Mumbai,Sales Share (%),26.011979201727918
-City & Region Sales Leaderboard,North / Delhi,Delhi,Net Sales,59244.7965
-City & Region Sales Leaderboard,North / Delhi,Delhi,Receipt Count,170.0
-City & Region Sales Leaderboard,North / Delhi,Delhi,ABV,348.49880294117645
-City & Region Sales Leaderboard,North / Delhi,Delhi,Sales Share (%),20.062467345466583
-City & Region Sales Leaderboard,West / Pune,Pune,Net Sales,49350.145
-City & Region Sales Leaderboard,West / Pune,Pune,Receipt Count,158.0
-City & Region Sales Leaderboard,West / Pune,Pune,ABV,312.3426898734177
-City & Region Sales Leaderboard,West / Pune,Pune,Sales Share (%),16.711774384380593
-City & Region Sales Leaderboard,South / Hyderabad,Hyderabad,Net Sales,29891.4055
-City & Region Sales Leaderboard,South / Hyderabad,Hyderabad,Receipt Count,103.0
-City & Region Sales Leaderboard,South / Hyderabad,Hyderabad,ABV,290.20782038834955
-City & Region Sales Leaderboard,South / Hyderabad,Hyderabad,Sales Share (%),10.122329422700444
-Department Performance,Electronics,,Net Sales,174357.7155
-Department Performance,Electronics,,Units Sold,480.0
-Department Performance,Electronics,,Average Promo Discount (%),7.604166666666666
-Department Performance,Home Goods,,Net Sales,60193.8445
-Department Performance,Home Goods,,Units Sold,473.0
-Department Performance,Home Goods,,Average Promo Discount (%),6.128048780487806
-Department Performance,Apparel,,Net Sales,39811.403
-Department Performance,Apparel,,Units Sold,618.0
-Department Performance,Apparel,,Average Promo Discount (%),7.00854700854701
-Department Performance,Personal Care,,Net Sales,13367.905
-Department Performance,Personal Care,,Units Sold,423.0
-Department Performance,Personal Care,,Average Promo Discount (%),7.22560975609756
-Department Performance,Fresh Produce,,Net Sales,7570.7789999999995
-Department Performance,Fresh Produce,,Units Sold,417.0
-Department Performance,Fresh Produce,,Average Promo Discount (%),7.21875
-Top 5 SKU Performance,POS-EL-102,,Net Sales,89173.644
-Top 5 SKU Performance,POS-EL-102,,Units Sold,112.0
-Top 5 SKU Performance,POS-EL-101,,Net Sales,44087.113
-Top 5 SKU Performance,POS-EL-101,,Units Sold,117.0
-Top 5 SKU Performance,POS-HG-403,,Net Sales,31497.8645
-Top 5 SKU Performance,POS-HG-403,,Units Sold,173.0
-Top 5 SKU Performance,POS-EL-104,,Net Sales,28319.3195
-Top 5 SKU Performance,POS-EL-104,,Units Sold,130.0
-Top 5 SKU Performance,POS-HG-401,,Net Sales,20190.31
-Top 5 SKU Performance,POS-HG-401,,Units Sold,163.0
-Monthly POS Sales Trend,2025-01,,Net Sales,28413.0095
-Monthly POS Sales Trend,2025-01,,Receipt Count,93.0
-Monthly POS Sales Trend,2025-01,,MoM Growth (%),
-Monthly POS Sales Trend,2025-02,,Net Sales,25771.7705
-Monthly POS Sales Trend,2025-02,,Receipt Count,89.0
-Monthly POS Sales Trend,2025-02,,MoM Growth (%),-9.295879058499601
-Monthly POS Sales Trend,2025-03,,Net Sales,20862.911
-Monthly POS Sales Trend,2025-03,,Receipt Count,62.0
-Monthly POS Sales Trend,2025-03,,MoM Growth (%),-19.04742827040152
-Monthly POS Sales Trend,2025-04,,Net Sales,25446.9045
-Monthly POS Sales Trend,2025-04,,Receipt Count,79.0
-Monthly POS Sales Trend,2025-04,,MoM Growth (%),21.971974572484164
-Monthly POS Sales Trend,2025-05,,Net Sales,24250.446500000002
-Monthly POS Sales Trend,2025-05,,Receipt Count,66.0
-Monthly POS Sales Trend,2025-05,,MoM Growth (%),-4.701782096914764
-Monthly POS Sales Trend,2025-06,,Net Sales,28222.8985
-Monthly POS Sales Trend,2025-06,,Receipt Count,74.0
-Monthly POS Sales Trend,2025-06,,MoM Growth (%),16.380943748808896
-Monthly POS Sales Trend,2025-07,,Net Sales,19280.581000000002
-Monthly POS Sales Trend,2025-07,,Receipt Count,90.0
-Monthly POS Sales Trend,2025-07,,MoM Growth (%),-31.684617722733186
-Monthly POS Sales Trend,2025-08,,Net Sales,31888.441
-Monthly POS Sales Trend,2025-08,,Receipt Count,67.0
-Monthly POS Sales Trend,2025-08,,MoM Growth (%),65.39149416711041
-Monthly POS Sales Trend,2025-09,,Net Sales,23236.8705
-Monthly POS Sales Trend,2025-09,,Receipt Count,69.0
-Monthly POS Sales Trend,2025-09,,MoM Growth (%),-27.130741512261448
-Monthly POS Sales Trend,2025-10,,Net Sales,17655.733
-Monthly POS Sales Trend,2025-10,,Receipt Count,81.0
-Monthly POS Sales Trend,2025-10,,MoM Growth (%),-24.01845592761728
-Monthly POS Sales Trend,2025-11,,Net Sales,22496.4505
-Monthly POS Sales Trend,2025-11,,Receipt Count,67.0
-Monthly POS Sales Trend,2025-11,,MoM Growth (%),27.41725591341917
-Monthly POS Sales Trend,2025-12,,Net Sales,27775.6305
-Monthly POS Sales Trend,2025-12,,Receipt Count,77.0
-Monthly POS Sales Trend,2025-12,,MoM Growth (%),23.46672422833993
-Day-of-Week Performance,Monday,,Net Sales,36310.967
-Day-of-Week Performance,Monday,,Receipt Count,123.0
-Day-of-Week Performance,Monday,,ABV,295.2111138211382
-Day-of-Week Performance,Tuesday,,Net Sales,49652.73
-Day-of-Week Performance,Tuesday,,Receipt Count,127.0
-Day-of-Week Performance,Tuesday,,ABV,390.9663779527559
-Day-of-Week Performance,Wednesday,,Net Sales,37361.246
-Day-of-Week Performance,Wednesday,,Receipt Count,132.0
-Day-of-Week Performance,Wednesday,,ABV,283.03974242424243
-Day-of-Week Performance,Thursday,,Net Sales,42035.194
-Day-of-Week Performance,Thursday,,Receipt Count,144.0
-Day-of-Week Performance,Thursday,,ABV,291.9110694444445
-Day-of-Week Performance,Friday,,Net Sales,40074.6525
-Day-of-Week Performance,Friday,,Receipt Count,128.0
-Day-of-Week Performance,Friday,,ABV,313.08322265625
-Day-of-Week Performance,Saturday,,Net Sales,45070.0085
-Day-of-Week Performance,Saturday,,Receipt Count,131.0
-Day-of-Week Performance,Saturday,,ABV,344.04586641221374
-Day-of-Week Performance,Sunday,,Net Sales,44796.849
-Day-of-Week Performance,Sunday,,Receipt Count,129.0
-Day-of-Week Performance,Sunday,,ABV,347.26239534883723
-Shift Performance,Morning,,Net Sales,64550.2555
-Shift Performance,Morning,,Receipt Count,186.0
-Shift Performance,Morning,,ABV,347.0443844086021
-Shift Performance,Afternoon,,Net Sales,87975.011
-Shift Performance,Afternoon,,Receipt Count,281.0
-Shift Performance,Afternoon,,ABV,313.0783309608541
-Shift Performance,Evening,,Net Sales,94462.3365
-Shift Performance,Evening,,Receipt Count,281.0
-Shift Performance,Evening,,ABV,336.1648985765125
-Shift Performance,Weekend-Peak,,Net Sales,48314.044
-Shift Performance,Weekend-Peak,,Receipt Count,166.0
-Shift Performance,Weekend-Peak,,ABV,291.0484578313253
-Register Utilization & Terminal Throughput,POS-01,,Settled Receipts,110.0
-Register Utilization & Terminal Throughput,POS-01,,Net Sales,34302.753
-Register Utilization & Terminal Throughput,POS-01,,Median Checkout Seconds,50.0
-Register Utilization & Terminal Throughput,POS-02,,Settled Receipts,94.0
-Register Utilization & Terminal Throughput,POS-02,,Net Sales,30106.03
-Register Utilization & Terminal Throughput,POS-02,,Median Checkout Seconds,50.0
-Register Utilization & Terminal Throughput,POS-03,,Settled Receipts,95.0
-Register Utilization & Terminal Throughput,POS-03,,Net Sales,30193.385000000002
-Register Utilization & Terminal Throughput,POS-03,,Median Checkout Seconds,50.0
-Register Utilization & Terminal Throughput,POS-04,,Settled Receipts,112.0
-Register Utilization & Terminal Throughput,POS-04,,Net Sales,30437.982
-Register Utilization & Terminal Throughput,POS-04,,Median Checkout Seconds,50.0
-Register Utilization & Terminal Throughput,POS-05,,Settled Receipts,113.0
-Register Utilization & Terminal Throughput,POS-05,,Net Sales,34805.6435
-Register Utilization & Terminal Throughput,POS-05,,Median Checkout Seconds,50.0
-Register Utilization & Terminal Throughput,POS-06,,Settled Receipts,115.0
-Register Utilization & Terminal Throughput,POS-06,,Net Sales,42920.5565
-Register Utilization & Terminal Throughput,POS-06,,Median Checkout Seconds,50.0
-Register Utilization & Terminal Throughput,POS-07,,Settled Receipts,110.0
-Register Utilization & Terminal Throughput,POS-07,,Net Sales,30711.5645
-Register Utilization & Terminal Throughput,POS-07,,Median Checkout Seconds,50.0
-Register Utilization & Terminal Throughput,POS-08,,Settled Receipts,116.0
-Register Utilization & Terminal Throughput,POS-08,,Net Sales,37725.402
-Register Utilization & Terminal Throughput,POS-08,,Median Checkout Seconds,50.0
-Register Utilization & Terminal Throughput,MOBILE-POS,,Settled Receipts,49.0
-Register Utilization & Terminal Throughput,MOBILE-POS,,Net Sales,24098.3305
-Register Utilization & Terminal Throughput,MOBILE-POS,,Median Checkout Seconds,50.0
-Receipt Status Breakdown (Overall),Settled,,Receipt Count,914.0
-Receipt Status Breakdown (Overall),Settled,,Share (%),81.68007149240393
-Receipt Status Breakdown (Overall),Refunded,,Receipt Count,106.0
-Receipt Status Breakdown (Overall),Refunded,,Share (%),9.472743521000893
-Receipt Status Breakdown (Overall),Voided,,Receipt Count,55.0
-Receipt Status Breakdown (Overall),Voided,,Share (%),4.915102770330653
-Receipt Status Breakdown (Overall),Hold,,Receipt Count,44.0
-Receipt Status Breakdown (Overall),Hold,,Share (%),3.932082216264522
-Receipt Status Share by Department,Apparel,Settled,Share (%),85.71428571428571
-Receipt Status Share by Department,Apparel,Refunded,Share (%),8.058608058608058
-Receipt Status Share by Department,Apparel,Voided,Share (%),4.395604395604396
-Receipt Status Share by Department,Apparel,Hold,Share (%),1.8315018315018317
-Receipt Status Share by Department,Electronics,Settled,Share (%),77.41935483870968
-Receipt Status Share by Department,Electronics,Refunded,Share (%),10.483870967741936
-Receipt Status Share by Department,Electronics,Voided,Share (%),7.661290322580645
-Receipt Status Share by Department,Electronics,Hold,Share (%),4.435483870967742
-Receipt Status Share by Department,Fresh Produce,Settled,Share (%),79.60199004975125
-Receipt Status Share by Department,Fresh Produce,Refunded,Share (%),10.44776119402985
-Receipt Status Share by Department,Fresh Produce,Voided,Share (%),3.9800995024875623
-Receipt Status Share by Department,Fresh Produce,Hold,Share (%),5.970149253731343
-Receipt Status Share by Department,Home Goods,Settled,Share (%),80.78817733990148
-Receipt Status Share by Department,Home Goods,Refunded,Share (%),10.344827586206897
-Receipt Status Share by Department,Home Goods,Voided,Share (%),5.911330049261084
-Receipt Status Share by Department,Home Goods,Hold,Share (%),2.955665024630542
-Receipt Status Share by Department,Personal Care,Settled,Share (%),84.5360824742268
-Receipt Status Share by Department,Personal Care,Refunded,Share (%),8.24742268041237
-Receipt Status Share by Department,Personal Care,Voided,Share (%),2.0618556701030926
-Receipt Status Share by Department,Personal Care,Hold,Share (%),5.154639175257731
-Refund and Void Gross Sales Audit,Refunded,,Gross Sales Lost,47260.945
-Refund and Void Gross Sales Audit,Voided,,Gross Sales Lost,29404.14
-Refund and Void Gross Sales Audit,Refunded + Voided,,Gross Sales Lost,76665.08499999999
-Checkout Speed vs Cashier Rating,All,,Pearson Correlation,-0.6797777140194867
-Checkout Speed Buckets,<=30s,,Mean Cashier Rating,4.598369565217391
-Checkout Speed Buckets,<=30s,,Receipt Count,184.0
-Checkout Speed Buckets,31-60s,,Mean Cashier Rating,4.390118577075099
-Checkout Speed Buckets,31-60s,,Receipt Count,506.0
-Checkout Speed Buckets,61-120s,,Mean Cashier Rating,4.150793650793651
-Checkout Speed Buckets,61-120s,,Receipt Count,252.0
-Checkout Speed Buckets,>120s,,Mean Cashier Rating,3.536723163841808
-Checkout Speed Buckets,>120s,,Receipt Count,177.0
-Promo Discount Tier Basket Elasticity,0% (Full Price),,Average Units per Basket,2.5155440414507773
-Promo Discount Tier Basket Elasticity,0% (Full Price),,Average Net Sales per Basket,315.50252590673574
-Promo Discount Tier Basket Elasticity,1%-10% (Low),,Average Units per Basket,2.6121794871794872
-Promo Discount Tier Basket Elasticity,1%-10% (Low),,Average Net Sales per Basket,347.0372980769231
-Promo Discount Tier Basket Elasticity,11%-20% (Medium),,Average Units per Basket,2.9195402298850577
-Promo Discount Tier Basket Elasticity,11%-20% (Medium),,Average Net Sales per Basket,324.1798275862069
-Promo Discount Tier Basket Elasticity,>20% (Deep),,Average Units per Basket,2.7857142857142856
-Promo Discount Tier Basket Elasticity,>20% (Deep),,Average Net Sales per Basket,210.3510714285714
-Tender Type Adoption,UPI,,Receipt Count,298.0
-Tender Type Adoption,UPI,,Sales Share (%),27.737052038859776
-Tender Type Adoption,UPI,,ABV,274.85896476510067
-Tender Type Adoption,Credit Card,,Receipt Count,222.0
-Tender Type Adoption,Credit Card,,Sales Share (%),25.909613196298903
-Tender Type Adoption,Credit Card,,ABV,344.6464617117117
-Tender Type Adoption,Debit Card,,Receipt Count,159.0
-Tender Type Adoption,Debit Card,,Sales Share (%),19.298913527563226
-Tender Type Adoption,Debit Card,,ABV,358.4277327044025
-Tender Type Adoption,Store Wallet,,Receipt Count,103.0
-Tender Type Adoption,Store Wallet,,Sales Share (%),12.752865885641338
-Tender Type Adoption,Store Wallet,,ABV,365.6254660194175
-Tender Type Adoption,Cash,,Receipt Count,103.0
-Tender Type Adoption,Cash,,Sales Share (%),10.509264785780216
-Tender Type Adoption,Cash,,ABV,301.30128155339804
-Tender Type Adoption,Unknown,,Receipt Count,29.0
-Tender Type Adoption,Unknown,,Sales Share (%),3.792290565856546
-Tender Type Adoption,Unknown,,ABV,386.1619482758621
-Tender Type Share by City,UPI,Mumbai,Share (%),28.68217054263566
-Tender Type Share by City,UPI,Pune,Share (%),33.54430379746836
-Tender Type Share by City,UPI,Bengaluru,Share (%),33.77777777777778
-Tender Type Share by City,UPI,Delhi,Share (%),32.94117647058823
-Tender Type Share by City,UPI,Hyderabad,Share (%),37.86407766990291
-Tender Type Share by City,Credit Card,Mumbai,Share (%),28.294573643410853
-Tender Type Share by City,Credit Card,Pune,Share (%),25.949367088607595
-Tender Type Share by City,Credit Card,Bengaluru,Share (%),20.88888888888889
-Tender Type Share by City,Credit Card,Delhi,Share (%),23.52941176470588
-Tender Type Share by City,Credit Card,Hyderabad,Share (%),20.388349514563107
-Tender Type Share by City,Debit Card,Mumbai,Share (%),17.829457364341085
-Tender Type Share by City,Debit Card,Pune,Share (%),15.822784810126583
-Tender Type Share by City,Debit Card,Bengaluru,Share (%),17.77777777777778
-Tender Type Share by City,Debit Card,Delhi,Share (%),18.823529411764707
-Tender Type Share by City,Debit Card,Hyderabad,Share (%),15.53398058252427
-Tender Type Share by City,Store Wallet,Mumbai,Share (%),10.852713178294573
-Tender Type Share by City,Store Wallet,Pune,Share (%),10.759493670886076
-Tender Type Share by City,Store Wallet,Bengaluru,Share (%),13.333333333333334
-Tender Type Share by City,Store Wallet,Delhi,Share (%),9.411764705882353
-Tender Type Share by City,Store Wallet,Hyderabad,Share (%),11.650485436893204
-Tender Type Share by City,Cash,Mumbai,Share (%),11.24031007751938
-Tender Type Share by City,Cash,Pune,Share (%),12.025316455696203
-Tender Type Share by City,Cash,Bengaluru,Share (%),11.555555555555555
-Tender Type Share by City,Cash,Delhi,Share (%),11.176470588235295
-Tender Type Share by City,Cash,Hyderabad,Share (%),9.70873786407767
-Tender Type Share by City,Unknown,Mumbai,Share (%),3.10077519379845
-Tender Type Share by City,Unknown,Pune,Share (%),1.89873417721519
-Tender Type Share by City,Unknown,Bengaluru,Share (%),2.666666666666667
-Tender Type Share by City,Unknown,Delhi,Share (%),4.117647058823529
-Tender Type Share by City,Unknown,Hyderabad,Share (%),4.854368932038835
+Analysis,Group,Metric,Value
+Topline KPIs,All,Total Settled Receipts,914.0
+Topline KPIs,All,Total Units Sold,2411.0
+Topline KPIs,All,Gross Sales,318615.25
+Topline KPIs,All,Total Promo Discount,23313.6
+Topline KPIs,All,Net Sales,295301.65
+Topline KPIs,All,Average Basket Value,323.09
+City Leaderboard,Bengaluru,Net Sales,80001.5
+City Leaderboard,Bengaluru,Receipt Count,225.0
+City Leaderboard,Bengaluru,ABV,355.56
+City Leaderboard,Bengaluru,Sales Share %,27.09
+City Leaderboard,Mumbai,Net Sales,76813.8
+City Leaderboard,Mumbai,Receipt Count,258.0
+City Leaderboard,Mumbai,ABV,297.73
+City Leaderboard,Mumbai,Sales Share %,26.01
+City Leaderboard,Delhi,Net Sales,59244.8
+City Leaderboard,Delhi,Receipt Count,170.0
+City Leaderboard,Delhi,ABV,348.5
+City Leaderboard,Delhi,Sales Share %,20.06
+City Leaderboard,Pune,Net Sales,49350.14
+City Leaderboard,Pune,Receipt Count,158.0
+City Leaderboard,Pune,ABV,312.34
+City Leaderboard,Pune,Sales Share %,16.71
+City Leaderboard,Hyderabad,Net Sales,29891.41
+City Leaderboard,Hyderabad,Receipt Count,103.0
+City Leaderboard,Hyderabad,ABV,290.21
+City Leaderboard,Hyderabad,Sales Share %,10.12
+Department Performance,Apparel,Net Sales,39811.4
+Department Performance,Apparel,Units Sold,618.0
+Department Performance,Apparel,Avg Discount %,7.01
+Department Performance,Electronics,Net Sales,174357.72
+Department Performance,Electronics,Units Sold,480.0
+Department Performance,Electronics,Avg Discount %,7.6
+Department Performance,Fresh Produce,Net Sales,7570.78
+Department Performance,Fresh Produce,Units Sold,417.0
+Department Performance,Fresh Produce,Avg Discount %,7.22
+Department Performance,Home Goods,Net Sales,60193.84
+Department Performance,Home Goods,Units Sold,473.0
+Department Performance,Home Goods,Avg Discount %,6.13
+Department Performance,Personal Care,Net Sales,13367.91
+Department Performance,Personal Care,Units Sold,423.0
+Department Performance,Personal Care,Avg Discount %,7.23
+Top 5 SKUs,POS-EL-102,Net Sales,89173.64
+Top 5 SKUs,POS-EL-101,Net Sales,44087.11
+Top 5 SKUs,POS-HG-403,Net Sales,31497.86
+Top 5 SKUs,POS-EL-104,Net Sales,28319.32
+Top 5 SKUs,POS-HG-401,Net Sales,20190.31
+Monthly Trend,2025-01,Net Sales,18256.52
+Monthly Trend,2025-01,Receipt Count,84.0
+Monthly Trend,2025-01,MoM Growth %,
+Monthly Trend,2025-02,Net Sales,23169.05
+Monthly Trend,2025-02,Receipt Count,81.0
+Monthly Trend,2025-02,MoM Growth %,26.91
+Monthly Trend,2025-03,Net Sales,28505.19
+Monthly Trend,2025-03,Receipt Count,64.0
+Monthly Trend,2025-03,MoM Growth %,23.03
+Monthly Trend,2025-04,Net Sales,33252.0
+Monthly Trend,2025-04,Receipt Count,86.0
+Monthly Trend,2025-04,MoM Growth %,16.65
+Monthly Trend,2025-05,Net Sales,26036.48
+Monthly Trend,2025-05,Receipt Count,73.0
+Monthly Trend,2025-05,MoM Growth %,-21.7
+Monthly Trend,2025-06,Net Sales,29488.47
+Monthly Trend,2025-06,Receipt Count,76.0
+Monthly Trend,2025-06,MoM Growth %,13.26
+Monthly Trend,2025-07,Net Sales,15778.88
+Monthly Trend,2025-07,Receipt Count,81.0
+Monthly Trend,2025-07,MoM Growth %,-46.49
+Monthly Trend,2025-08,Net Sales,23379.26
+Monthly Trend,2025-08,Receipt Count,69.0
+Monthly Trend,2025-08,MoM Growth %,48.17
+Monthly Trend,2025-09,Net Sales,26269.27
+Monthly Trend,2025-09,Receipt Count,72.0
+Monthly Trend,2025-09,MoM Growth %,12.36
+Monthly Trend,2025-10,Net Sales,19405.67
+Monthly Trend,2025-10,Receipt Count,76.0
+Monthly Trend,2025-10,MoM Growth %,-26.13
+Monthly Trend,2025-11,Net Sales,21222.9
+Monthly Trend,2025-11,Receipt Count,72.0
+Monthly Trend,2025-11,MoM Growth %,9.36
+Monthly Trend,2025-12,Net Sales,30537.96
+Monthly Trend,2025-12,Receipt Count,80.0
+Monthly Trend,2025-12,MoM Growth %,43.89
+Day of Week,Friday,Net Sales,39071.33
+Day of Week,Friday,Receipt Count,120.0
+Day of Week,Friday,ABV,325.59
+Day of Week,Monday,Net Sales,36437.23
+Day of Week,Monday,Receipt Count,123.0
+Day of Week,Monday,ABV,296.24
+Day of Week,Saturday,Net Sales,51830.65
+Day of Week,Saturday,Receipt Count,137.0
+Day of Week,Saturday,ABV,378.33
+Day of Week,Sunday,Net Sales,40657.58
+Day of Week,Sunday,Receipt Count,135.0
+Day of Week,Sunday,ABV,301.17
+Day of Week,Thursday,Net Sales,46127.67
+Day of Week,Thursday,Receipt Count,146.0
+Day of Week,Thursday,ABV,315.94
+Day of Week,Tuesday,Net Sales,43283.11
+Day of Week,Tuesday,Receipt Count,128.0
+Day of Week,Tuesday,ABV,338.15
+Day of Week,Wednesday,Net Sales,37894.08
+Day of Week,Wednesday,Receipt Count,125.0
+Day of Week,Wednesday,ABV,303.15
+Shift Performance,Afternoon,Net Sales,87975.01
+Shift Performance,Afternoon,Receipt Count,281.0
+Shift Performance,Afternoon,ABV,313.08
+Shift Performance,Evening,Net Sales,94462.34
+Shift Performance,Evening,Receipt Count,281.0
+Shift Performance,Evening,ABV,336.16
+Shift Performance,Morning,Net Sales,64550.26
+Shift Performance,Morning,Receipt Count,186.0
+Shift Performance,Morning,ABV,347.04
+Shift Performance,Weekend-Peak,Net Sales,48314.04
+Shift Performance,Weekend-Peak,Receipt Count,166.0
+Shift Performance,Weekend-Peak,ABV,291.05
+Register Utilization,MOBILE-POS,Settled Receipts,49.0
+Register Utilization,MOBILE-POS,Net Sales,24098.33
+Register Utilization,MOBILE-POS,Median Checkout Seconds,50.0
+Register Utilization,POS-01,Settled Receipts,110.0
+Register Utilization,POS-01,Net Sales,34302.75
+Register Utilization,POS-01,Median Checkout Seconds,50.0
+Register Utilization,POS-02,Settled Receipts,94.0
+Register Utilization,POS-02,Net Sales,30106.03
+Register Utilization,POS-02,Median Checkout Seconds,50.0
+Register Utilization,POS-03,Settled Receipts,95.0
+Register Utilization,POS-03,Net Sales,30193.39
+Register Utilization,POS-03,Median Checkout Seconds,50.0
+Register Utilization,POS-04,Settled Receipts,112.0
+Register Utilization,POS-04,Net Sales,30437.98
+Register Utilization,POS-04,Median Checkout Seconds,50.0
+Register Utilization,POS-05,Settled Receipts,113.0
+Register Utilization,POS-05,Net Sales,34805.64
+Register Utilization,POS-05,Median Checkout Seconds,50.0
+Register Utilization,POS-06,Settled Receipts,115.0
+Register Utilization,POS-06,Net Sales,42920.56
+Register Utilization,POS-06,Median Checkout Seconds,50.0
+Register Utilization,POS-07,Settled Receipts,110.0
+Register Utilization,POS-07,Net Sales,30711.56
+Register Utilization,POS-07,Median Checkout Seconds,50.0
+Register Utilization,POS-08,Settled Receipts,116.0
+Register Utilization,POS-08,Net Sales,37725.4
+Register Utilization,POS-08,Median Checkout Seconds,50.0
+Receipt Status,Settled,Share %,81.68
+Receipt Status,Refunded,Share %,9.47
+Receipt Status,Voided,Share %,4.92
+Receipt Status,Hold,Share %,3.93
+Refund and Void Loss,Refunded,Gross Sales Lost,47260.94
+Refund and Void Loss,Voided,Gross Sales Lost,29404.14
+Refund and Void Loss,Total,Gross Sales Lost,76665.08
+Checkout vs Rating,All,Pearson Correlation,-0.68
+Checkout Speed Buckets,<=30s,Mean Rating,4.6
+Checkout Speed Buckets,<=30s,Receipt Count,184.0
+Checkout Speed Buckets,31-60s,Mean Rating,4.39
+Checkout Speed Buckets,31-60s,Receipt Count,506.0
+Checkout Speed Buckets,61-120s,Mean Rating,4.15
+Checkout Speed Buckets,61-120s,Receipt Count,252.0
+Checkout Speed Buckets,>120s,Mean Rating,3.54
+Checkout Speed Buckets,>120s,Receipt Count,177.0
+Promo Tiers,0% (Full Price),Avg Units per Basket,2.52
+Promo Tiers,0% (Full Price),Avg Net Sales per Basket,315.5
+Promo Tiers,1%-10% (Low),Avg Units per Basket,2.61
+Promo Tiers,1%-10% (Low),Avg Net Sales per Basket,347.04
+Promo Tiers,11%-20% (Medium),Avg Units per Basket,2.92
+Promo Tiers,11%-20% (Medium),Avg Net Sales per Basket,324.18
+Promo Tiers,>20% (Deep),Avg Units per Basket,2.79
+Promo Tiers,>20% (Deep),Avg Net Sales per Basket,210.35
+Tender Adoption,Cash,Receipt Count,103.0
+Tender Adoption,Cash,Sales Share %,10.51
+Tender Adoption,Cash,ABV,301.3
+Tender Adoption,Credit Card,Receipt Count,222.0
+Tender Adoption,Credit Card,Sales Share %,25.91
+Tender Adoption,Credit Card,ABV,344.65
+Tender Adoption,Debit Card,Receipt Count,159.0
+Tender Adoption,Debit Card,Sales Share %,19.3
+Tender Adoption,Debit Card,ABV,358.43
+Tender Adoption,Store Wallet,Receipt Count,103.0
+Tender Adoption,Store Wallet,Sales Share %,12.75
+Tender Adoption,Store Wallet,ABV,365.63
+Tender Adoption,UPI,Receipt Count,298.0
+Tender Adoption,UPI,Sales Share %,27.74
+Tender Adoption,UPI,ABV,274.86
+Tender Adoption,Unknown,Receipt Count,29.0
+Tender Adoption,Unknown,Sales Share %,3.79
+Tender Adoption,Unknown,ABV,386.16

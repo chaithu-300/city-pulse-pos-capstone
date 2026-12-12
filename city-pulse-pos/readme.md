@@ -13,6 +13,28 @@ Each layer saves its output, and the next layer reads it.
 | Gold: store KPIs | `scripts/gold.py` | `data/silver_data.csv` | `reports/gold_*.csv` |
 | BI: charts | `scripts/bi.py` | `data/silver_data.csv`, `reports/gold_*.csv` | `reports/*.png` |
 
+## Project structure
+
+```text
+city-pulse-pos/
+├── readme.md
+├── setup.sh                  # creates the virtual environment and installs packages
+├── requirement.txt           # pandas, numpy, matplotlib
+├── .gitattributes            # keeps setup.sh working on Windows
+├── data/
+│   ├── raw_data.csv          # original receipts
+│   ├── bronze_data.csv       # made by bronze.py
+│   └── silver_data.csv       # made by silver.py
+├── scripts/
+│   ├── bronze.py             # cleaning
+│   ├── silver.py             # new columns
+│   ├── gold.py               # store KPIs
+│   └── bi.py                 # charts
+└── reports/
+    ├── gold_*.csv            # 15 KPI tables made by gold.py
+    └── 01_*.png to 11_*.png  # 11 charts made by bi.py
+```
+
 ## Setup and run
 
 In VS Code, open this folder and a Git Bash terminal (or any terminal on macOS/Linux):

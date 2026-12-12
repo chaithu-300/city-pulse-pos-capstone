@@ -1,7 +1,4 @@
-"""BI layer: draw 11 charts from the gold tables and save them in reports/.
-
-Run gold.py first, because this script reads the CSV files it creates.
-"""
+"""BI layer: draw 11 charts from the gold tables."""
 
 from pathlib import Path
 
@@ -23,7 +20,7 @@ def bar_chart(ax, names, values, labels, title, xlabel, ylabel):
     bars = ax.bar(names, values, color=BLUE)
     ax.bar_label(bars, labels=labels, padding=3)
     ax.set(title=title, xlabel=xlabel, ylabel=ylabel)
-    ax.margins(y=0.15)  # leave space above the bars for the labels
+    ax.margins(y=0.15)
 
 
 def save(filename):
@@ -34,7 +31,7 @@ def save(filename):
     print("Saved", filename)
 
 
-# Check that the gold tables match the silver data before drawing anything.
+# Stop if the gold tables are out of date
 silver = pd.read_csv(PROJECT_DIR / "data" / "silver_data.csv")
 silver_net_sales = silver[silver["Receipt_Status"] == "Settled"]["Net_Sales"].sum()
 kpis = load("topline_kpis").set_index("Metric")["Value"]
@@ -70,7 +67,7 @@ bar_chart(ax, city["Store_City"], city["Net_Sales"], labels,
 save("02_city_sales.png")
 
 
-# 3. Net sales by department (horizontal bars, smallest first so the largest is on top)
+# 3. Net sales by department
 dept = load("department_performance").sort_values("Net_Sales")
 fig, ax = plt.subplots(figsize=(9, 5))
 bars = ax.barh(dept["Department"], dept["Net_Sales"], color=BLUE)
@@ -88,11 +85,11 @@ bar_chart(ax, sku["Item_SKU"], sku["Net_Sales"], [f"${value:,.0f}" for value in 
 save("04_top5_skus.png")
 
 
-# 5. Monthly trend, with growth over the previous month above each point
+# 5. Monthly trend
 month = load("monthly_trend")
 fig, ax = plt.subplots(figsize=(11, 5))
 ax.plot(month["Txn_Month"], month["Net_Sales"], color=BLUE, marker="o")
-for i in range(1, len(month)):  # start at 1 because January has no previous month
+for i in range(1, len(month)):
     ax.annotate(f"{month['MoM_Growth_Pct'][i]:+.1f}%", (i, month["Net_Sales"][i]),
                 xytext=(0, 10), textcoords="offset points", ha="center",
                 bbox={"facecolor": "white", "edgecolor": "none", "pad": 1})
@@ -101,7 +98,7 @@ ax.set_ylim(0, month["Net_Sales"].max() * 1.15)
 save("05_monthly_trend.png")
 
 
-# 6. Weekday and shift, side by side
+# 6. Weekday and shift
 day = load("weekday_performance")
 shift = load("shift_performance")
 fig, (left, right) = plt.subplots(1, 2, figsize=(15, 5), sharey=True)
@@ -112,7 +109,7 @@ bar_chart(right, shift["Shift_Name"], shift["Net_Sales"], [f"${value:,.0f}" for 
 save("06_day_and_shift.png")
 
 
-# 7. Registers: two panels, because receipts and seconds are different units
+# 7. Registers
 reg = load("register_utilization")
 fig, (top, bottom) = plt.subplots(2, 1, figsize=(11, 8))
 bar_chart(top, reg["Register_ID"], reg["Settled_Receipts"], reg["Settled_Receipts"],
@@ -147,7 +144,7 @@ bar_chart(ax, promo["Promo_Tier"], promo["Avg_Net_Sales_Per_Basket"],
 save("10_promo_tier.png")
 
 
-# 11. Tender type share by city (each stacked bar adds up to 100%)
+# 11. Tender type share by city
 tender = load("tender_by_city").set_index("Store_City")
 tender = tender[["UPI", "Credit Card", "Debit Card", "Store Wallet", "Cash", "Unknown"]]
 colors = [BLUE, "#f47230", "#00b894", "#f2a600", "#ee7fac", "#c2c2c2"]

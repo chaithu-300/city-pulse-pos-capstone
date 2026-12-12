@@ -1,8 +1,4 @@
-"""Silver layer: enrich the cleaned receipts with sales, calendar and bucket features.
-
-Reads  data/bronze_data.csv
-Writes data/silver_data.csv
-"""
+"""Silver layer: add sales, calendar and group columns."""
 
 from pathlib import Path
 
@@ -19,39 +15,34 @@ MONEY_COLUMNS = ["Unit_Price", "Gross_Sales", "Net_Sales", "Promo_Amount", "Sale
 
 
 def enrich(df):
-    # 1. Sales features. Rounded as they are made, so Gross - Promo = Net on every receipt.
+    """Add the 10 new columns and round the money columns."""
     df["Gross_Sales"] = (df["Units_Sold"] * df["Unit_Price"]).round(2)
     df["Net_Sales"] = (df["Gross_Sales"] * (1 - df["Promo_Discount"])).round(2)
     df["Promo_Amount"] = df["Gross_Sales"] - df["Net_Sales"]
 
-    # 2. Calendar features.
     df["Txn_Month"] = df["Txn_Date"].dt.strftime("%Y-%m")
     df["Txn_DayOfWeek"] = df["Txn_Date"].dt.day_name()
     df["Is_Weekend"] = df["Txn_DayOfWeek"].isin(["Saturday", "Sunday"])
 
-    # 3. Promo tier. Each bin includes its upper edge, so exactly 10% is Low.
     df["Promo_Tier"] = pd.cut(
         df["Promo_Discount"], bins=[-np.inf, 0, 0.10, 0.20, np.inf], labels=PROMO_TIERS
     )
 
-    # 4. Checkout speed bucket.
     df["Checkout_Speed_Bucket"] = pd.cut(
         df["Checkout_Seconds"], bins=[-np.inf, 30, 60, 120, np.inf], labels=SPEED_BUCKETS
     )
 
-    # 5. Terminal flag.
     df["Is_Mobile_POS"] = df["Register_ID"] == "MOBILE-POS"
 
-    # 6. Sales lost to refunds and voids.
     is_lost = df["Receipt_Status"].isin(["Refunded", "Voided"])
     df["Sales_Lost"] = df["Gross_Sales"].where(is_lost, 0.0)
 
-    # 7. Round all monetary columns.
     df[MONEY_COLUMNS] = df[MONEY_COLUMNS].round(2)
     return df
 
 
 def main():
+    """Read the bronze data, enrich it, check for nulls and save it."""
     df = enrich(pd.read_csv(INPUT_PATH, parse_dates=["Txn_Date"]))
 
     nulls = df.isna().sum()

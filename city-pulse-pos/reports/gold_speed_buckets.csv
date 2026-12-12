@@ -1,0 +1,5 @@
+﻿Checkout_Speed_Bucket,Mean_Cashier_Rating,Receipt_Count
+<=30s,4.6,184
+31-60s,4.39,506
+61-120s,4.15,252
+>120s,3.54,177

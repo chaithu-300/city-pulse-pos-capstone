@@ -1,10 +1,4 @@
-"""Gold layer: store KPIs, printed as tables and saved as CSVs.
-
-Reads  data/silver_data.csv
-Writes reports/gold_*.csv
-
-Usage: python scripts/gold.py [--city ALL|Mumbai|Pune|Bengaluru|Delhi|Hyderabad]
-"""
+"""Gold layer: calculate store KPIs and save them as CSV files."""
 
 import argparse
 from pathlib import Path
@@ -34,8 +28,8 @@ def sales_summary(settled, keys):
     return table
 
 
-# 1. Executive topline KPIs.
 def topline_kpis(settled):
+    """1. Overall totals for settled receipts."""
     receipts = settled["Receipt_ID"].nunique()
     net_sales = settled["Net_Sales"].sum()
     rows = [
@@ -49,8 +43,8 @@ def topline_kpis(settled):
     return pd.DataFrame(rows, columns=["Metric", "Value"])
 
 
-# 2. City and region leaderboard. The share is always of the whole chain, even with --city.
 def city_leaderboard(settled, chain_net_sales):
+    """2. Rank cities by net sales and share of the chain."""
     table = sales_summary(settled, ["Store_Region", "Store_City"])
     table["Chain_Share_Pct"] = table["Net_Sales"] / chain_net_sales * 100
     table = table.sort_values("Net_Sales", ascending=False).reset_index()
@@ -58,8 +52,8 @@ def city_leaderboard(settled, chain_net_sales):
     return table
 
 
-# 3. Departments and top 5 SKUs.
 def department_performance(settled):
+    """3a. Sales, units and average discount by department."""
     table = settled.groupby("Department").agg(
         Net_Sales=("Net_Sales", "sum"),
         Units_Sold=("Units_Sold", "sum"),
@@ -70,14 +64,15 @@ def department_performance(settled):
 
 
 def top_skus(settled):
+    """3b. The 5 products with the highest net sales."""
     table = settled.groupby(["Item_SKU", "Department"]).agg(
         Net_Sales=("Net_Sales", "sum"), Units_Sold=("Units_Sold", "sum")
     )
     return table.sort_values("Net_Sales", ascending=False).head(5).reset_index()
 
 
-# 4. Monthly trend. Months with no sales stay in the table as 0.
 def monthly_trend(settled):
+    """4. Monthly sales and growth over the previous month."""
     table = settled.groupby("Txn_Month").agg(
         Net_Sales=("Net_Sales", "sum"), Receipt_Count=("Receipt_ID", "nunique")
     )
@@ -86,17 +81,18 @@ def monthly_trend(settled):
     return table.rename_axis("Txn_Month").reset_index()
 
 
-# 5. Weekdays and shifts.
 def weekday_performance(settled):
+    """5a. Sales by day of the week."""
     return sales_summary(settled, "Txn_DayOfWeek").reindex(WEEKDAYS).reset_index()
 
 
 def shift_performance(settled):
+    """5b. Sales by store shift."""
     return sales_summary(settled, "Shift_Name").reindex(SHIFTS).reset_index()
 
 
-# 6. Registers.
 def register_utilization(settled):
+    """6. Receipts, sales and median checkout time by register."""
     table = settled.groupby("Register_ID").agg(
         Settled_Receipts=("Receipt_ID", "nunique"),
         Net_Sales=("Net_Sales", "sum"),
@@ -105,8 +101,8 @@ def register_utilization(settled):
     return table.reindex(REGISTERS).reset_index()
 
 
-# 7. Receipt status and refund/void loss (all receipts).
 def receipt_status(data):
+    """7a. Share of each receipt status and the sales lost."""
     table = data.groupby("Receipt_Status").agg(
         Receipt_Count=("Receipt_ID", "nunique"), Gross_Sales_Lost=("Sales_Lost", "sum")
     )
@@ -116,6 +112,7 @@ def receipt_status(data):
 
 
 def status_by_department(data):
+    """7b. Receipt status share and sales lost by department."""
     table = pd.crosstab(data["Department"], data["Receipt_Status"], normalize="index") * 100
     table = table.reindex(columns=STATUSES, fill_value=0).add_suffix("_Pct")
     table["Gross_Sales_Lost"] = data.groupby("Department")["Sales_Lost"].sum()
@@ -123,21 +120,22 @@ def status_by_department(data):
     return table.rename_axis(columns=None).reset_index()
 
 
-# 8. Checkout speed against cashier rating (all receipts).
 def speed_rating_correlation(data):
+    """8a. Correlation between checkout time and cashier rating."""
     value = data["Checkout_Seconds"].corr(data["Cashier_Rating"])
     return pd.DataFrame({"Metric": ["Pearson Correlation"], "Value": [round(value, 4)]})
 
 
 def speed_buckets(data):
+    """8b. Average rating for each checkout speed group."""
     table = data.groupby("Checkout_Speed_Bucket").agg(
         Mean_Cashier_Rating=("Cashier_Rating", "mean"), Receipt_Count=("Receipt_ID", "nunique")
     )
     return table.reindex(SPEED_BUCKETS).reset_index()
 
 
-# 9. Promo tiers.
 def promo_tiers(settled):
+    """9. Average basket size and value by discount level."""
     table = settled.groupby("Promo_Tier").agg(
         Receipt_Count=("Receipt_ID", "nunique"),
         Avg_Units_Per_Basket=("Units_Sold", "mean"),
@@ -146,20 +144,21 @@ def promo_tiers(settled):
     return table.reindex(PROMO_TIERS).reset_index()
 
 
-# 10. Tender types overall and by city.
 def tender_adoption(settled):
+    """10a. Receipts, sales share and ABV by payment type."""
     table = sales_summary(settled, "Tender_Type")
     table["Sales_Share_Pct"] = table["Net_Sales"] / table["Net_Sales"].sum() * 100
     return table.sort_values("Receipt_Count", ascending=False).reset_index()
 
 
 def tender_by_city(settled):
-    """Each row is a city and adds up to 100%."""
+    """10b. Payment type share (%) within each city."""
     table = pd.crosstab(settled["Store_City"], settled["Tender_Type"], normalize="index") * 100
     return table.rename_axis(columns=None).reset_index()
 
 
 def parse_city():
+    """Read the --city option from the command line."""
     parser = argparse.ArgumentParser(description="City Pulse POS store KPIs (gold layer).")
     parser.add_argument(
         "--city", default="ALL", type=lambda text: text.strip().title(),
@@ -169,11 +168,11 @@ def parse_city():
 
 
 def main():
+    """Build every KPI table, print it and save it."""
     city = parse_city()
     data = pd.read_csv(INPUT_PATH, encoding="utf-8")
     chain_net_sales = data.loc[data["Receipt_Status"] == "Settled", "Net_Sales"].sum()
 
-    # A city run gets its own file names, so it never overwrites the chain-wide CSVs bi.py reads.
     suffix = ""
     if city != "All":
         data = data[data["Store_City"] == city]
@@ -205,11 +204,10 @@ def main():
     for title, name, table in reports:
         print(f"\n{title}")
         shown = table
-        if name == "topline_kpis":  # one column holds both counts and dollars
+        if name == "topline_kpis":
             shown = table.assign(Value=[f"{v:,.0f}" if m.startswith("Total") and "Promo" not in m
                                         else f"${v:,.2f}" for m, v in table.to_numpy()])
         print(shown.to_string(index=False, float_format="{:,.2f}".format, na_rep="-"))
-        # utf-8-sig lets Excel show the dash in the promo tier names correctly.
         table.round(4 if name == "speed_rating_correlation" else 2).to_csv(
             REPORTS_DIR / f"gold_{name}{suffix}.csv", index=False, encoding="utf-8-sig"
         )
